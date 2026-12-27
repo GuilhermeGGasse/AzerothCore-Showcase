@@ -78,27 +78,7 @@ The system uses a Next.js frontend connected to a Python backend built with Fast
 
 ### Architecture Overview
 
-flowchart TD
-    A[Next.js Frontend] -->|HTTP Request| B[FastAPI Backend]
-
-    B --> C[Application and Domain Services]
-    C --> D[RAG Orchestration Layer]
-
-    D --> E[Knowledge Retrieval]
-    E --> F[Vector Retrieval]
-
-    F -->|Similarity Search Query| G[(PostgreSQL + pgvector)]
-    G -->|Relevant Document Chunks| F
-
-    F -->|Retrieved Knowledge| H[Context Builder]
-    H -->|Prepared Context| I[LLM Generation]
-
-    I -->|Generated Output| B
-    B -->|HTTP Response| A
-
-    J[Knowledge Ingestion Pipeline] --> K[Document Processing]
-    K --> L[Chunking and Embeddings]
-    L -->|Store Documents and Embeddings| G
+![Azeroth Core Architecture](./architecture-diagram.png)
 
 ### Core Components
 
