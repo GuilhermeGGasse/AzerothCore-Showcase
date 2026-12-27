@@ -8,11 +8,11 @@ Azeroth Core is an AI-powered workspace designed to organize, retrieve, and leve
 
 It is a tool geared toward creating World of Warcraft content for YouTube channels, enabling users to streamline and shorten various stages of the production process.
 
-The project combines knowledge ingestion, vector embeddings, semantic search, and Retrieval-Augmented Generation (RAG) to support research and content development grounded in indexed reference material.
-
 Azeroth Core is designed to support the content production workflow of Warcraft-focused YouTube creators, with a specialization in Warcraft lore.
 
 Rather than treating research, writing, and production as isolated activities, the platform connects them through an integrated workspace. Its domain entities work together to support the development of content from initial research to audiovisual preparation.
+
+The project combines knowledge ingestion, vector embeddings, semantic search, and Retrieval-Augmented Generation (RAG) to support research and content development grounded in indexed reference material.
 
 ### Integrated Production Workflow
 
@@ -26,7 +26,7 @@ Voice Narration: support the voice production stage of the content creation proc
 
 Captions: support caption preparation as part of the audiovisual production workflow.
 
-Connected Workspace
+### Connected Workspace
 
 Research, ideas, screenplays, voice narration, and captions are organized as interconnected parts of the same production environment.
 
@@ -60,13 +60,15 @@ Azeroth Core explores how modern AI infrastructure and retrieval techniques can 
 
 - **Screenplay Generation:** generate structured scripts with narrative blocks and visual directions, using retrieved context to support factual accuracy. It generates script blocks for each of the chapters derived from the concept.
 
-- **Voice Generation:** Generate AI voice for each of the script blocks in every chapter. The system saves the files and allows them to be downloaded to your local machine.
+- **Voice Generation:** Generate AI voice for each of the script blocks in every chapter, using local voice model. 
 
-- **Caption Generation:** Generate a caption for each of the completed AI-generated narrations, organized by block and chapter. The system saves the files and allows them to be downloaded to your computer.
+- **Caption Generation:** Generate a caption for each of the completed AI-generated narrations, organized by block and chapter. 
 
 - **Project Organization:** organize research, ideas, screenplays, voices and captions within dedicated projects, providing a centralized workspace for content development.
 
 - **Interface and workspace:** Each of the aforementioned entities—research, idea, script, voice, and subtitle—has its own dedicated page. When a project is selected, the ideas and research generated within it are displayed. Other entities are linked based on the selected project and idea.
+
+- **File export:** All entities and their details (chapters and blocks) are organized within the interface. There is an option to export them to your local machine, where they will be saved in a directory with the files organized.
 
 ## 4. How It Works
 
