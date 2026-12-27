@@ -6,20 +6,42 @@
 
 Azeroth Core is an AI-powered workspace designed to organize, retrieve, and leverage knowledge from the Warcraft universe.
 
+It is a tool geared toward creating World of Warcraft content for YouTube channels, enabling users to streamline and shorten various stages of the production process.
+
 The project combines knowledge ingestion, vector embeddings, semantic search, and Retrieval-Augmented Generation (RAG) to support research and content development grounded in indexed reference material.
 
-It brings together information retrieval and AI-assisted generation in a unified environment, allowing users to explore historical events, characters, factions, and other aspects of Warcraft lore through contextual interactions.
+Azeroth Core is designed to support the content production workflow of Warcraft-focused YouTube creators, with a specialization in Warcraft lore.
+
+Rather than treating research, writing, and production as isolated activities, the platform connects them through an integrated workspace. Its domain entities work together to support the development of content from initial research to audiovisual preparation.
+
+### Integrated Production Workflow
+
+Research: investigate Warcraft lore, historical events, characters, factions, and relationships using the platform's knowledge base.
+
+Ideas: transform research findings into structured content ideas, maintaining connections with their supporting research.
+
+Screenplays: develop structured scripts from selected ideas, using retrieved knowledge to support factual accuracy and narrative development.
+
+Voice Narration: support the voice production stage of the content creation process.
+
+Captions: support caption preparation as part of the audiovisual production workflow.
+
+Connected Workspace
+
+Research, ideas, screenplays, voice narration, and captions are organized as interconnected parts of the same production environment.
+
+This approach helps creators maintain continuity between research and editorial development, reducing fragmentation across the different stages of content production.
 
 ## 2. Project Goals
 
-The project addresses the challenge of researching and working with a large, fragmented body of lore information.
+The project addresses the challenge of researching and working with a vast and fragmented body of information regarding a mythology or narrative universe. The process of creating explanatory content for a target audience entails many steps that precede the actual use of editing software; this project enhances that phase of the workflow.
 
 Its primary goals are:
 
 - **Knowledge Centralization:** organize Warcraft-related reference material into a structured knowledge base.
 - **Semantic Retrieval:** retrieve relevant information based on meaning and context rather than relying exclusively on exact keyword matches.
 - **Context-Aware Generation:** provide relevant retrieved information to language models to support more grounded responses and content generation.
-- **Research Efficiency:** reduce the effort required to locate and connect information across multiple reference sources.
+- **Interconnection between entities:** All video production involves research, ideas, scripts, narration and subtitles.
 - **Modular Architecture:** build a maintainable foundation that separates ingestion, retrieval, orchestration, and application responsibilities.
 
 Azeroth Core explores how modern AI infrastructure and retrieval techniques can be applied to a specialized knowledge domain, combining software engineering principles with practical applications of LLMs.
@@ -32,13 +54,19 @@ Azeroth Core explores how modern AI infrastructure and retrieval techniques can 
 
 - **Retrieval-Augmented Generation (RAG):** combine retrieved knowledge with language models to generate responses grounded in relevant reference material.
 
-- **AI-Assisted Research:** support the exploration of lore, historical events, characters, factions, and relationships through contextual information retrieval.
+- **Conducting research:** support the exploration of lore, historical events, characters, factions, and relationships through contextual information retrieval.
 
-- **Idea Development:** assist in structuring and developing content ideas based on researched knowledge.
+- **Idea development:** assists in structuring and developing content ideas based on researched information. These ideas are organized into video chapters, accompanied by an editorial note.
 
-- **Screenplay Generation:** generate structured scripts with narrative blocks and visual directions, using retrieved context to support factual accuracy.
+- **Screenplay Generation:** generate structured scripts with narrative blocks and visual directions, using retrieved context to support factual accuracy. It generates script blocks for each of the chapters derived from the concept.
 
-- **Project Organization:** organize research, ideas, and screenplays within dedicated projects, providing a centralized workspace for content development.
+- **Voice Generation:** Generate AI voice for each of the script blocks in every chapter. The system saves the files and allows them to be downloaded to your local machine.
+
+- **Caption Generation:** Generate a caption for each of the completed AI-generated narrations, organized by block and chapter. The system saves the files and allows them to be downloaded to your computer.
+
+- **Project Organization:** organize research, ideas, screenplays, voices and captions within dedicated projects, providing a centralized workspace for content development.
+
+- **Interface and workspace:** Each of the aforementioned entities—research, idea, script, voice, and subtitle—has its own dedicated page. When a project is selected, the ideas and research generated within it are displayed. Other entities are linked based on the selected project and idea.
 
 ## 4. How It Works
 
@@ -62,7 +90,7 @@ The retrieved material is assembled into a contextual reference and passed to th
 
 ### 5. Application Workflows
 
-The generated output is integrated into the appropriate workspace functionality, supporting research, idea development, and screenplay creation.
+The generated output is integrated into the appropriate workspace functionality, supporting research, idea development, screenplay creation, voice and caption generation.
 
 ---
 
@@ -92,26 +120,30 @@ The FastAPI backend exposes application endpoints and coordinates business opera
 
 **3. Knowledge Ingestion Pipeline**
 
-Responsible for collecting and processing reference material, organizing documents into chunks, generating embeddings, and storing the resulting knowledge in the database.
+Responsible for processing reference material, organizing documents into chunks, generating embeddings, and storing the resulting knowledge in the database.
 
 **4. RAG Orchestration Layer**
 
-Coordinates the retrieval and generation workflow. It connects the knowledge retrieval components, context construction, prompt preparation, and language model generation.
+Coordinates the retrieval and generation workflow, managing the interaction between knowledge retrieval, context construction, prompt preparation, and language model generation.
 
 **5. Retrieval Layer**
 
-Responsible for finding relevant knowledge from the indexed documents. It combines knowledge retrieval logic with vector similarity search powered by pgvector.
+Responsible for finding relevant information from the indexed knowledge base. It combines knowledge retrieval logic with vector similarity search powered by pgvector.
 
-**6. Persistence Layer**
+**6. Context and Generation Components**
+
+The Context Builder organizes retrieved document chunks into a structured reference context. The generation components prepare the prompt and interact with language models to produce context-aware outputs.
+
+**7. Persistence Layer**
 
 PostgreSQL provides persistent storage for application data and the indexed knowledge base. The pgvector extension enables vector operations, while SQLAlchemy provides database interaction and Alembic manages schema migrations.
 
 ### Architectural Principles
 
-- **Modularity:** separate responsibilities across dedicated application components.
-- **Separation of Concerns:** distinguish business logic, retrieval, orchestration, and persistence.
-- **Extensibility:** provide a foundation for introducing additional knowledge sources and application capabilities.
-- **Maintainability:** organize backend responsibilities to facilitate testing, maintenance, and further development.
+- **Modularity:** separate system responsibilities into dedicated application components.
+- **Separation of Concerns:** isolate business logic, knowledge retrieval, orchestration, and data persistence.
+- **Extensibility:** establish a foundation for integrating additional knowledge sources and expanding application capabilities.
+- **Maintainability:** promote organized components and clear responsibilities to facilitate testing, maintenance, and future development.
 
 ## 6. Tech Stack
 
