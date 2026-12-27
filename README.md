@@ -66,7 +66,7 @@ Azeroth Core explores how modern AI infrastructure and retrieval techniques can 
 
 - **Project Organization:** organize research, ideas, screenplays, voices and captions within dedicated projects, providing a centralized workspace for content development.
 
-- **Interface and workspace:** Each of the aforementioned entities—research, idea, script, voice, and subtitle—has its own dedicated page. When a project is selected, the ideas and research generated within it are displayed. Other entities are linked based on the selected project and idea.
+- **Interface and workspace:** each of the elements mentioned—research, idea, script, voice, and caption—has its own dedicated page, in addition to the projects page. On the projects page, you can view all entities related to a project, along with their specific details. Other entities include a selector for linking to a project or idea, and they display their own individual details.
 
 - **File export:** All entities and their details (chapters and blocks) are organized within the interface. There is an option to export them to your local machine, where they will be saved in a directory with the files organized.
 
