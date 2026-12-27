@@ -184,3 +184,15 @@ The project has an established frontend and backend architecture, with core appl
 Current development focuses on improving knowledge retrieval, refining content processing, expanding application capabilities, and strengthening the overall reliability of the system.
 
 The showcase will continue to evolve alongside the application, documenting its functionality, architecture, and technical progress.
+
+## 11. Repository Notice
+
+This repository is intended exclusively as a public showcase of the AzerothCore platform and its engineering work.
+
+The application's source code, internal implementation, and proprietary assets are maintained in a separate private repository and are not publicly available.
+
+This repository may include product descriptions, architecture documentation, technology references, screenshots, and demonstration materials for portfolio and presentation purposes.
+
+All rights to the AzerothCore platform, its source code, and proprietary materials remain with their respective owner.
+
+This repository does not contain the application's source code and is not intended for redistribution or reproduction of the platform.
