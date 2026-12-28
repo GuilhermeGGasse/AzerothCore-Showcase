@@ -201,7 +201,7 @@ This testing approach provides a foundation for improving reliability, detecting
 
 ### Main Problems, development of solutions and results
 
-#### Narrative Continuity and Generation Quality:
+#### First Challenge: Narrative Continuity and Generation Quality:
 
 #### 1. Problem Description
  Narrative continuity between chapters and sections: each generation treated parts of the content as if the context needed to be reintroduced, even when certain events had already been presented or explored in greater depth previously.
