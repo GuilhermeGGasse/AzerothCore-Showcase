@@ -175,6 +175,12 @@ Azeroth Core combines modern web technologies, backend engineering, and AI infra
 ### Development and Infrastructure
 - **Docker** — containerized database environment.
 
+## 7. Demonstration
+
+### Examples
+
+
+
 ## 8. Engineering Highlights
 
 ### Decisions
@@ -246,7 +252,9 @@ The showcase will continue to evolve alongside the application, documenting its 
 
 ## 10. Disclaimer
 
+The project aims for maximized production efficiency, though "perfection" cannot be guaranteed. While the scripts are produced to a high standard of quality, they still require human review and correction.
 
+The product is designed for a "human-in-the-loop" operational model rather than full, 100% automation. The value of the application lies in streamlining workflows, not in eliminating the need for human involvement.
 
 ## 11. Repository Notice
 
