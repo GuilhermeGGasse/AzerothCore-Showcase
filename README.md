@@ -175,6 +175,65 @@ Azeroth Core combines modern web technologies, backend engineering, and AI infra
 ### Development and Infrastructure
 - **Docker** — containerized database environment.
 
+## 7. Engineering Highlights
+
+### Decisions
+
+#### 1.  Modular RAG Architecture
+
+Azeroth Core adopts a modular RAG architecture that separates knowledge retrieval, context construction, prompt preparation, and LLM generation into dedicated components coordinated by an orchestration layer.
+
+Rather than concentrating the entire workflow within a single service, each component has a specific responsibility, allowing retrieval strategies, context management, and generation processes to be independently maintained, tested, and refined.
+
+This architectural decision improves maintainability, supports independent component evolution, and provides a foundation for expanding the system's AI capabilities.
+
+### Tests
+
+#### Automated Testing and Validation
+
+Azeroth Core uses Pytest to support automated testing and validation of backend components.
+
+Testing has been applied to critical application infrastructure, including authentication and security mechanisms, helping verify expected behavior and identify implementation issues during development.
+
+Security-related tests have been successfully executed, validating the implemented authentication and security utilities.
+
+This testing approach provides a foundation for improving reliability, detecting regressions, and maintaining the system as its architecture and functionality evolve.
+
+### Main Problems, development of solutions and results
+
+- **Narrative Continuity and Generation Quality** -
+
+#### 1. Problem Description
+ Narrative continuity between chapters and sections: each generation treated parts of the content as if the context needed to be reintroduced, even when certain events had already been presented or explored in greater depth previously.
+
+This led to three consequences:
+- Repetition of information and explanations.
+- A waste of space on unnecessary recontextualization.
+- Reduced historical coverage, as the repeated content occupied space that could have been used to develop other events.
+
+#### 2. Investigation and Root Cause Analysis
+
+The issue was investigated across the screenplay generation pipeline, examining how prompt construction, previous section content, and contextual information influenced the generated output.
+
+The investigation highlighted the importance of maintaining awareness of previously developed material across multiple generation stages. Without sufficiently clear continuity instructions, individual sections could reintroduce information that had already been adequately explained, instead of progressing the narrative.
+
+#### 3. Generation and Continuity Improvements
+
+The screenplay generation process was refined to establish clearer continuity between chapters and narration blocks.
+
+Previous content is considered when generating subsequent sections, allowing the model to distinguish between information that has already been covered and material that requires further development.
+
+Generation instructions were also refined to discourage unnecessary repetition while preserving the ability to revisit established events when introducing new perspectives, relevant details, causes, or consequences.
+
+#### 4. Results and Improvements
+
+These improvements established a more coherent narrative progression across multi-section screenplays.
+
+The generation process became better at avoiding redundant explanations and unnecessary historical recontextualization, allowing more room for previously underdeveloped events and relevant information.
+
+The result is a more connected screenplay structure, with greater emphasis on narrative continuity, historical coverage, and meaningful development throughout the content.
+
+
 ## 9. Project Status
 
 **Azeroth Core is under active development.**
@@ -184,6 +243,10 @@ The project has an established frontend and backend architecture, with core appl
 Current development focuses on improving knowledge retrieval, refining content processing, expanding application capabilities, and strengthening the overall reliability of the system.
 
 The showcase will continue to evolve alongside the application, documenting its functionality, architecture, and technical progress.
+
+## 10. Disclaimer
+
+
 
 ## 11. Repository Notice
 
