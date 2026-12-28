@@ -185,7 +185,7 @@ Some examples of real-world use of AzerothCore, involving the product's primary 
 ![idea-all-chapters-thrall-idea](./images/idea-all-chapters-thrall-idea.png)
 
 #### 2. Chapters of the generated concept "Varian Story"
-![screenplay-varian](./images/screenplay-varian.png)
+![all-screenplays-varian](./images/all-screenplays-varian.png)
 
 #### 3. Voice for a "History of Gnomeregan" script segment in the queue
 ![voice-1-queued-voice](./images/voice-1-queued-voice.png)
