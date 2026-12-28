@@ -179,7 +179,25 @@ Azeroth Core combines modern web technologies, backend engineering, and AI infra
 
 ### Examples
 
+Some examples of real-world use of AzerothCore, involving the product's primary features.
 
+#### 1. All chapters of the generated concept "Thrall's Story"
+![idea-all-chapters-thrall-idea](./images/idea-all-chapters-thrall-idea.png)
+
+#### 2. Chapters of the generated concept "Varian Story"
+![screenplay-varian](./images/screenplay-varian.png)
+
+#### 3. Voice for a "History of Gnomeregan" script segment in the queue
+![voice-1-queued-voice](./images/voice-1-queued-voice.png)
+
+#### 4. The same voice from a "History of Gnomeregan" script block being processed (its turn in the queue)
+![voice-1-processing-voice](./images/voice-1-processing-voice.png)
+
+#### 5. A generated caption from a script segment about the "history of the island of Theramore"
+![caption-generate-button](./images/caption-generate-button.png)
+
+#### 6. List of generated subtitles from the "History of the Isle of Theramore" script segment
+![caption-list-generated-captions](./images/caption-list-generated-captions.png)
 
 ## 8. Engineering Highlights
 
